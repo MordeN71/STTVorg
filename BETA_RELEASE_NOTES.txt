@@ -1,0 +1,58 @@
+STTV BETA 1 — RELEASE NOTES
+============================
+
+PUBLIC PRODUCT
+- HLTV-like portal structure, but original STTV visual identity.
+- Home contains only core information: CTR Top 5, active/upcoming tournaments, featured tournament/news, Top 5 players, transfers, and only LIVE/soon matches.
+- Completed tournaments leave the active home list automatically.
+- One advertising placement on the home page.
+- Public team/player/event/match profiles redesigned for clear information density.
+
+ACCOUNTS & ROLES
+- Email/password registration and login are functional in the local beta.
+- Steam and FACEIT entry points are present; production OAuth/OpenID keys and public callback URL are required before public launch.
+- Roles: USER, ORGANIZER, TRUSTED, ADMIN.
+- Team creators are managers/owners internally and are not displayed as roster members.
+
+TEAM WORKFLOW
+- Team registration is a moderation request.
+- 5-player roster form with role, real name, birth date, Steam64, FACEIT, and optional photo.
+- Missing player photo uses STTV silhouette.
+- Team logo/name/roster changes are moderation requests.
+- Roster moves support leaving, bench, transfer to another team, free-agent and later joining from free-agent/bench.
+- Approved moves generate transfer history.
+
+TOURNAMENT WORKFLOW
+- Organizer application is moderated.
+- Tournament creation is moderated.
+- Supports 8/16/24/32 slots, prize pool and payouts, online/location, map pool, BO format, playoff, groups+playoff, qualifier.
+- Automatic draw/group generation.
+- Match scheduling with date/time/map/veto/GOTV/official stream.
+- Official server/GOTV can be enforced for live-pool matches.
+
+CTR
+- Compact rating scale; no 1000/1500 seed displayed publicly.
+- New teams are UNRANKED until a confirmed official result.
+- Match page previews approximate CTR gain/loss for both outcomes.
+- Small weekly decay and additional inactivity decay are supported.
+
+MODERATION / CONTROL CENTER
+- /admin intentionally returns 404.
+- First owner setup generates a random hidden Control Center path.
+- Knowing the hidden path is not sufficient: ADMIN/TRUSTED role is still required.
+- Team/tournament/roster submissions can be approved or rejected from Control Center.
+
+LIVE MATCH CENTER
+- Native CS2 Game State Integration ingest retained.
+- SSE transport from server to browser.
+- Canvas radar interpolation.
+- Low latency GSI config installer.
+- Local CS2 radar importer.
+- Scoreboard, game log, radar, stream, GOTV and caster-request support remain available on match pages.
+
+BEFORE PUBLIC INTERNET DEPLOYMENT
+- Move users/sessions from JSON/in-memory storage to PostgreSQL/Redis.
+- Put the app behind HTTPS/reverse proxy.
+- Configure Steam OpenID and FACEIT OAuth callback URLs/keys.
+- Store secrets only in environment variables.
+- Add email verification, password reset, rate limits, CSRF protections and production audit backups.

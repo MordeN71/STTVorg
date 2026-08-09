@@ -1,0 +1,27 @@
+STTV V16 — map image sources
+
+Dust2:
+https://www.pcgamesn.com/wp-content/sites/pcgamesn/2023/03/counter-strike-2-maps-dust-2.jpg
+Source page: PCGamesN — All CS2 maps for competitive and casual play
+
+Nuke:
+https://cdn.fastly.steamstatic.com/apps/csgo/images/reintroducing_nuke/comparisons/small_upperbomb_011_new.jpg?v=1
+Source page: Counter-Strike / Valve — Reintroducing Nuke
+
+Mirage:
+https://escorenews.com/media/news/pic-20230606-1280x720-7901743894.png
+Source page: Escorenews — CS2 new Mirage map screenshots
+
+Cache:
+https://www.gamingonlinux.com/uploads/articles/tagline_images/573327734id28922gol.jpg
+Source page: GamingOnLinux — Cache arrives in Counter-Strike 2
+
+Anubis:
+https://prosettings.net/wp-content/uploads/anubis-1-1920x1057.jpg
+Source page: ProSettings — Anubis in CS2 in 15 Breathtaking Images
+
+Played maps are stored locally in grayscale for the STTV UI.
+Anubis is stored in color because the decider was not played.
+
+V28: Ancient/Inferno/Vertigo tiles are original abstract SVG artwork generated locally for STTV, not copied screenshots.
+Map pool basis: FACEIT Season 9 / current Active Duty as of 2026-08-09.

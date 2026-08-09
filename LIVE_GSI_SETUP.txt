@@ -1,0 +1,37 @@
+STTV BETA — реальный LIVE из CS2
+
+1) Запусти start.bat.
+2) Запусти INSTALL_GSI_TEST_MATCH.bat.
+3) Полностью перезапусти CS2.
+4) В FACEIT должен быть включён GOTV (у тебя он уже включён на скриншоте).
+5) Подключись С ЭТОГО ЖЕ ПК к GOTV/CSTV матча как spectator/observer.
+6) Открой http://localhost:3320/matches/match-sttv-live-test
+7) В блоке CS2 / GSI должно стать CONNECTED.
+
+Что начнёт идти автоматически:
+- счёт и раунд;
+- таймер/phase;
+- все 10 игроков в TAB;
+- HP, armor, money, K/A/D, active weapon;
+- позиции игроков и бомбы на tactical map;
+- killfeed (восстанавливается по K/D delta GSI).
+
+ВАЖНО ПРО МИНИКАРТУ
+GSI отдаёт реальные world coordinates. Чтобы точки идеально совпадали с картинкой радара, добавь в Admin -> Матчи:
+- Radar image URL — настоящий top-down radar этой карты;
+- Radar pos_x;
+- Radar pos_y;
+- Radar scale.
+Эти три значения берутся из overview карты. Без них STTV включает AUTO mode: точки двигаются реально, но привязка к геометрии картинки приблизительная.
+
+GOTV address сам по себе НЕ является JSON API сайта. Нужен CS2 observer client + GSI config.
+
+
+BETA LIVE PERFORMANCE:
+1) Run start.bat.
+2) Run INSTALL_GSI_TEST_MATCH.bat again — it replaces the old 0.10 throttle config with low-latency 0.016 config.
+3) Fully restart CS2.
+4) Run IMPORT_CS2_RADARS.bat once to import official/local CS2 radar textures and overview calibration.
+5) Join GOTV.
+
+The page uses SSE and Canvas interpolation, so the radar is drawn at monitor refresh rate instead of the old 500 ms browser polling.

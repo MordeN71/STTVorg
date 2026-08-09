@@ -1,0 +1,2010 @@
+{
+  "teams": [
+    {
+      "id": "team-holoxy",
+      "slug": "holoxy",
+      "name": "HOLOXY",
+      "country": "RU",
+      "logo": "/assets/teams/holoxy.png",
+      "description": "Состав по Counter-Strike 2.",
+      "createdAt": "2026-08-09T00:00:00Z",
+      "coach": "",
+      "city": "",
+      "founded": "",
+      "rosterSlots": 5,
+      "ownerUserId": "",
+      "managers": []
+    },
+    {
+      "id": "team-curia",
+      "slug": "curia",
+      "name": "CURIA",
+      "country": "RU",
+      "logo": "/assets/teams/curia.png",
+      "description": "",
+      "createdAt": "2026-08-09T00:00:00Z",
+      "coach": "",
+      "city": "",
+      "founded": "",
+      "rosterSlots": 5,
+      "ownerUserId": "",
+      "managers": []
+    },
+    {
+      "id": "team-pivnaya-kega",
+      "slug": "pivnaya-kega",
+      "name": "PIVNAYA KEGA",
+      "country": "",
+      "logo": "/assets/teams/pivnaya-kega.png",
+      "description": "",
+      "createdAt": "2026-08-09T00:00:00Z",
+      "coach": "",
+      "city": "",
+      "founded": "",
+      "achievements": [
+        {
+          "id": "sun-strike-sf-win",
+          "title": "Победа в 1/2 финала SUN STRIKE",
+          "subtitle": "CURIA 1:2 PIVNAYA KEGA",
+          "eventSlug": "sun-strike",
+          "type": "match-victory"
+        }
+      ],
+      "rosterSlots": 5,
+      "ownerUserId": "",
+      "managers": []
+    },
+    {
+      "id": "team-wild-i2",
+      "slug": "wild-i2",
+      "name": "WILD 12",
+      "country": "",
+      "logo": "/assets/teams/wild-i2.png",
+      "description": "",
+      "createdAt": "2026-08-09T00:00:00Z",
+      "coach": "",
+      "city": "",
+      "founded": "",
+      "rosterSlots": 5,
+      "ownerUserId": "",
+      "managers": []
+    },
+    {
+      "id": "team-eclipse",
+      "slug": "team-eclipse",
+      "name": "Team Eclipse (OBN)",
+      "country": "",
+      "logo": "/assets/teams/team-eclipse.png",
+      "description": "",
+      "createdAt": "2026-08-09T00:00:00Z",
+      "coach": "",
+      "city": "",
+      "founded": "",
+      "rosterSlots": 5,
+      "unknownRosterSlots": 5,
+      "ownerUserId": "",
+      "managers": []
+    },
+    {
+      "id": "team-fish",
+      "slug": "fish-team",
+      "name": "FISH Team",
+      "country": "",
+      "logo": "/assets/teams/fish-team.png",
+      "description": "",
+      "createdAt": "2026-08-09T00:00:00Z",
+      "coach": "",
+      "city": "",
+      "founded": "",
+      "rosterSlots": 5,
+      "ownerUserId": "",
+      "managers": []
+    },
+    {
+      "id": "team-jfk",
+      "slug": "jfk",
+      "name": "Team JFK",
+      "country": "",
+      "logo": "/assets/teams/jfk.png",
+      "description": "",
+      "createdAt": "2026-08-09T00:00:00Z",
+      "coach": "",
+      "city": "",
+      "founded": "",
+      "rosterSlots": 5,
+      "ownerUserId": "",
+      "managers": []
+    },
+    {
+      "id": "team-platina",
+      "slug": "platina-esports",
+      "name": "Platina eSports",
+      "country": "",
+      "logo": "/assets/teams/platina-esports.png",
+      "description": "",
+      "createdAt": "2026-08-09T00:00:00Z",
+      "coach": "",
+      "city": "",
+      "founded": "",
+      "rosterSlots": 5,
+      "ownerUserId": "",
+      "managers": []
+    }
+  ],
+  "players": [
+    {
+      "id": "player-w0k",
+      "slug": "w0k",
+      "nick": "w0k",
+      "name": "",
+      "country": "RU",
+      "role": "Rifler",
+      "teamSlug": "holoxy",
+      "avatar": "/assets/silhouettes/silhouette-3.png",
+      "steam": "",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "STARTER",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-cyber",
+      "slug": "cyber-sperma",
+      "nick": "Cyber_Sperma",
+      "name": "",
+      "country": "RU",
+      "role": "Rifler",
+      "teamSlug": "holoxy",
+      "avatar": "/assets/silhouettes/silhouette-6.png",
+      "steam": "",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "STARTER",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-skver",
+      "slug": "skverrrr",
+      "nick": "Skverrrr",
+      "name": "",
+      "country": "RU",
+      "role": "Rifler",
+      "teamSlug": "holoxy",
+      "avatar": "/assets/silhouettes/silhouette-5.png",
+      "steam": "",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "STARTER",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-zhopik",
+      "slug": "zhopikwest",
+      "nick": "zhopikwest",
+      "name": "",
+      "country": "RU",
+      "role": "Rifler",
+      "teamSlug": "holoxy",
+      "avatar": "/assets/silhouettes/silhouette-2.png",
+      "steam": "",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "STARTER",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-benz",
+      "slug": "benz1n92",
+      "nick": "Benz1n92",
+      "name": "",
+      "country": "RU",
+      "role": "Rifler",
+      "teamSlug": "holoxy",
+      "avatar": "/assets/silhouettes/silhouette-6.png",
+      "steam": "",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "STARTER",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-king",
+      "slug": "king",
+      "nick": "king",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "jfk",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-2.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-veidt-depr",
+      "slug": "veidt-depr",
+      "nick": "veidt depr?",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "jfk",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-6.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-lostkilkau",
+      "slug": "lostkilkau",
+      "nick": "lostkilkau",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "jfk",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-2.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-modify",
+      "slug": "modify",
+      "nick": "modify",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "jfk",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-4.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-vernixz",
+      "slug": "vernixz",
+      "nick": "vernixz",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "jfk",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-2.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-x0rek",
+      "slug": "x0rek",
+      "nick": "X0rek",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "fish-team",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-3.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-kos-kwc",
+      "slug": "kos-kwc",
+      "nick": "kos!kWC",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "fish-team",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-4.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-fro9",
+      "slug": "fro9",
+      "nick": "fRo9",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "fish-team",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-5.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-pokayashka",
+      "slug": "pokayashka",
+      "nick": "Покаяшка",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "fish-team",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-1.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-fish-player",
+      "slug": "fish-player",
+      "nick": "Fish",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "fish-team",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-5.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-pryzrock",
+      "slug": "pryzrock",
+      "nick": "Pryzrock",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "pivnaya-kega",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-4.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-y0r1k-z",
+      "slug": "y0r1k-z",
+      "nick": "Y0r1k [Z]",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "pivnaya-kega",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-3.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-arti4e",
+      "slug": "arti4e",
+      "nick": "arti4e",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "pivnaya-kega",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-1.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-mamma-mia",
+      "slug": "mamma-mia",
+      "nick": "mamma mia",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "pivnaya-kega",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-2.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-traweru",
+      "slug": "traweru",
+      "nick": "Traweru",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "pivnaya-kega",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-6.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-a1ma3ik",
+      "slug": "a1ma3ik",
+      "nick": "A1ma3ik",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "platina-esports",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-5.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-oaz1s",
+      "slug": "oaz1s",
+      "nick": "Oaz1s",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "platina-esports",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-3.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-magnojezzz",
+      "slug": "magnojezzz",
+      "nick": "magnojezzz",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "platina-esports",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-3.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-b1rb4risk0",
+      "slug": "b1rb4risk0",
+      "nick": "b1rb4risk0",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "platina-esports",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-3.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-morix",
+      "slug": "morix",
+      "nick": "morix",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "platina-esports",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-4.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-mallii",
+      "slug": "mallii",
+      "nick": "maLLii",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "curia",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-6.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-f0rg3",
+      "slug": "f0rg3",
+      "nick": "f0rg3",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "curia",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-5.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-zantaro",
+      "slug": "zantaro",
+      "nick": "zantaro",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "curia",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-2.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-b1bl",
+      "slug": "b1bl",
+      "nick": "b1bL",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "curia",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-5.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-dan1cee",
+      "slug": "dan1cee",
+      "nick": "dan1cee",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "curia",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-2.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-boll-me-kurac",
+      "slug": "boll-me-kurac",
+      "nick": "boll me kurac",
+      "name": "",
+      "country": "",
+      "role": "Stand-in",
+      "teamSlug": "holoxy",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-6.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "STAND-IN",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-lite-iomen",
+      "slug": "lite-iomen",
+      "nick": "LITE | iomen-_-",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "wild-i2",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-4.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-lite-miracle",
+      "slug": "lite-miracle",
+      "nick": "LITE | miracle_",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "wild-i2",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-1.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-altius-natus",
+      "slug": "altius-natus",
+      "nick": "Altius natus",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "wild-i2",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-6.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-millionvillainsintheheart",
+      "slug": "millionvillainsintheheart",
+      "nick": "millionvillainsintheheart",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "wild-i2",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-3.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-lite-nokyy",
+      "slug": "lite-nokyy",
+      "nick": "LITE | nokyy",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "wild-i2",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-1.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-nirkoisik",
+      "slug": "nirkoisik",
+      "nick": "Nirkoisik",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "jfk",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-5.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-waitq-911",
+      "slug": "waitq-911",
+      "nick": "Waitq 911",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "jfk",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-3.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-boss-pro",
+      "slug": "boss-pro",
+      "nick": "босс про",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "curia",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-3.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-skazali-pom",
+      "slug": "skazali-pom",
+      "nick": "сказали пом…",
+      "name": "",
+      "country": "",
+      "role": "Rifler",
+      "teamSlug": "curia",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-4.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "PLAYED",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-bot-jenssen",
+      "slug": "bot-jenssen",
+      "nick": "Bot Jenssen",
+      "name": "",
+      "country": "",
+      "role": "Stand-in",
+      "teamSlug": "pivnaya-kega",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-5.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "STAND-IN",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    },
+    {
+      "id": "player-bot-cory",
+      "slug": "bot-cory",
+      "nick": "Bot Cory",
+      "name": "",
+      "country": "",
+      "role": "Stand-in",
+      "teamSlug": "pivnaya-kega",
+      "steam": "",
+      "avatar": "/assets/silhouettes/silhouette-4.png",
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "status": "STAND-IN",
+      "faceit": "",
+      "isPlaceholder": false,
+      "steam64": ""
+    }
+  ],
+  "events": [
+    {
+      "id": "event-sun-strike",
+      "slug": "sun-strike",
+      "name": "SUN STRIKE",
+      "tier": "COMMUNITY",
+      "dates": "02.08 — 06.08",
+      "city": "Online",
+      "sponsor": "PLATINA ESPORTS",
+      "status": "ЗАВЕРШЁН",
+      "format": "Single elimination · 1/4 BO1 · 1/2 BO3",
+      "prize": "",
+      "cover": "/assets/sun-strike-cover.png",
+      "mapGallery": [
+        {
+          "name": "Mirage",
+          "image": "/assets/maps/map-mirage.jpg",
+          "status": "Сыграна"
+        },
+        {
+          "name": "Cache",
+          "image": "/assets/maps/map-cache.jpg",
+          "status": "Сыграна"
+        },
+        {
+          "name": "Dust2",
+          "image": "/assets/maps/map-dust2.jpg",
+          "status": "Сыграна"
+        },
+        {
+          "name": "Nuke",
+          "image": "/assets/maps/map-nuke.jpg",
+          "status": "Сыграна"
+        },
+        {
+          "name": "Anubis",
+          "image": "/assets/maps/map-anubis.jpg",
+          "status": "Decider · не сыграна"
+        }
+      ],
+      "featured": false,
+      "ownerUserId": "",
+      "serverRequired": false
+    },
+    {
+      "id": "event-mlt-league-s5",
+      "slug": "mlt-league-s5",
+      "name": "MLT LEAGUE S5",
+      "tier": "MLT LEAGUE",
+      "dates": "14–16 августа 2026",
+      "city": "ONLINE",
+      "sponsor": "",
+      "organizer": "MLT Tournaments",
+      "status": "СКОРО",
+      "format": "BO3 · ONLINE",
+      "prize": "2500 ₽",
+      "teamsCount": 8,
+      "entryFee": "500 ₽",
+      "cover": "/assets/events/mlt-league-s5/banner.jpg",
+      "poster": "/assets/events/mlt-league-s5/poster.jpg",
+      "logo": "/assets/events/mlt-league-s5/logo.png",
+      "featured": true,
+      "description": "MLT LEAGUE 5 SEASON · 14–16 августа · 8 команд · BO3 · ONLINE",
+      "teamSlots": [
+        {
+          "slot": 1,
+          "status": "TBA",
+          "teamSlug": ""
+        },
+        {
+          "slot": 2,
+          "status": "TBA",
+          "teamSlug": ""
+        },
+        {
+          "slot": 3,
+          "status": "TBA",
+          "teamSlug": ""
+        },
+        {
+          "slot": 4,
+          "status": "TBA",
+          "teamSlug": ""
+        },
+        {
+          "slot": 5,
+          "status": "TBA",
+          "teamSlug": ""
+        },
+        {
+          "slot": 6,
+          "status": "TBA",
+          "teamSlug": ""
+        },
+        {
+          "slot": 7,
+          "status": "TBA",
+          "teamSlug": ""
+        },
+        {
+          "slot": 8,
+          "status": "TBA",
+          "teamSlug": ""
+        }
+      ],
+      "prizeDistribution": [
+        {
+          "place": "1st",
+          "amount": "TBA"
+        },
+        {
+          "place": "2nd",
+          "amount": "TBA"
+        },
+        {
+          "place": "3–4th",
+          "amount": "TBA"
+        }
+      ],
+      "formatSections": [
+        {
+          "title": "Турнир",
+          "text": "8 команд · ONLINE"
+        },
+        {
+          "title": "Матчи",
+          "text": "BO3"
+        }
+      ],
+      "mapPool": [
+        {
+          "name": "Cache",
+          "image": "/assets/maps/map-cache.jpg",
+          "tag": "ACTIVE"
+        },
+        {
+          "name": "Dust2",
+          "image": "/assets/maps/map-dust2.jpg",
+          "tag": "ACTIVE"
+        },
+        {
+          "name": "Mirage",
+          "image": "/assets/maps/map-mirage.jpg",
+          "tag": "ACTIVE"
+        },
+        {
+          "name": "Inferno",
+          "image": "/assets/maps/map-inferno.svg",
+          "tag": "ACTIVE"
+        },
+        {
+          "name": "Nuke",
+          "image": "/assets/maps/map-nuke.jpg",
+          "tag": "ACTIVE"
+        },
+        {
+          "name": "Ancient",
+          "image": "/assets/maps/map-ancient.svg",
+          "tag": "ACTIVE"
+        },
+        {
+          "name": "Anubis",
+          "image": "/assets/maps/map-anubis.jpg",
+          "tag": "ACTIVE"
+        },
+        {
+          "name": "Vertigo",
+          "image": "/assets/maps/map-vertigo.svg",
+          "tag": "FACEIT OPTIONAL"
+        }
+      ],
+      "ownerUserId": "",
+      "serverRequired": true
+    },
+    {
+      "id": "event-sttv-live-test",
+      "slug": "sttv-live-test",
+      "name": "STTV LIVE TEST",
+      "tier": "STTV TEST EVENT",
+      "dates": "9 августа 2026",
+      "city": "ONLINE",
+      "sponsor": "",
+      "organizer": "STTV",
+      "status": "LIVE TEST",
+      "format": "BO1 · 5x5",
+      "prize": "TEST",
+      "teamsCount": 2,
+      "entryFee": "—",
+      "featured": false,
+      "cover": "/assets/maps/map-mirage.jpg",
+      "logo": "/assets/sttv-logo-transparent-full.png",
+      "description": "Тестовый 5×5 матч для проверки live-страницы, стримов, killfeed и radar.",
+      "betaHidden": true,
+      "ownerUserId": "",
+      "serverRequired": true
+    }
+  ],
+  "matches": [
+    {
+      "id": "match-sttv-live-test",
+      "eventSlug": "sttv-live-test",
+      "date": "09.08.2026",
+      "time": "18:30",
+      "status": "LIVE",
+      "bo": "BO1",
+      "stage": "Test Match",
+      "teamA": "holoxy",
+      "teamB": "curia",
+      "scoreA": 7,
+      "scoreB": 5,
+      "map": "Mirage",
+      "mapImage": "/assets/maps/map-mirage.jpg",
+      "location": "ONLINE",
+      "mode": "5x5",
+      "playerStats": [],
+      "vetoText": "",
+      "streamUrl": "",
+      "streamTitle": "Official STTV Stream",
+      "gotvAddress": "",
+      "liveFeedMode": "WEBHOOK",
+      "liveFeedKey": "sttv-live-e9a8aa1d4082fd590e46b53a",
+      "liveState": {
+        "map": "Mirage",
+        "round": 13,
+        "phase": "LIVE",
+        "clock": "1:17",
+        "scoreA": 7,
+        "scoreB": 5,
+        "players": [
+          {
+            "playerSlug": "w0k",
+            "nick": "w0k",
+            "team": "A",
+            "hp": 100,
+            "armor": 100,
+            "money": 3200,
+            "kills": 8,
+            "assists": 0,
+            "deaths": 6,
+            "adr": 68,
+            "weapon": "M4A1-S",
+            "alive": true,
+            "x": 0.18,
+            "y": 0.28
+          },
+          {
+            "playerSlug": "cyber-sperma",
+            "nick": "Cyber_Sperma",
+            "team": "A",
+            "hp": 100,
+            "armor": 100,
+            "money": 3650,
+            "kills": 9,
+            "assists": 1,
+            "deaths": 7,
+            "adr": 72.1,
+            "weapon": "AK-47",
+            "alive": true,
+            "x": 0.28,
+            "y": 0.42
+          },
+          {
+            "playerSlug": "skverrrr",
+            "nick": "Skverrrr",
+            "team": "A",
+            "hp": 100,
+            "armor": 100,
+            "money": 4100,
+            "kills": 10,
+            "assists": 2,
+            "deaths": 8,
+            "adr": 76.2,
+            "weapon": "M4A1-S",
+            "alive": true,
+            "x": 0.36,
+            "y": 0.66
+          },
+          {
+            "playerSlug": "zhopikwest",
+            "nick": "zhopikwest",
+            "team": "A",
+            "hp": 100,
+            "armor": 100,
+            "money": 4550,
+            "kills": 11,
+            "assists": 3,
+            "deaths": 6,
+            "adr": 80.3,
+            "weapon": "AK-47",
+            "alive": true,
+            "x": 0.22,
+            "y": 0.73
+          },
+          {
+            "playerSlug": "benz1n92",
+            "nick": "Benz1n92",
+            "team": "A",
+            "hp": 100,
+            "armor": 100,
+            "money": 5000,
+            "kills": 12,
+            "assists": 0,
+            "deaths": 7,
+            "adr": 84.4,
+            "weapon": "M4A1-S",
+            "alive": true,
+            "x": 0.45,
+            "y": 0.34
+          },
+          {
+            "playerSlug": "mallii",
+            "nick": "maLLii",
+            "team": "B",
+            "hp": 100,
+            "armor": 100,
+            "money": 2800,
+            "kills": 7,
+            "assists": 1,
+            "deaths": 7,
+            "adr": 65,
+            "weapon": "AWP",
+            "alive": true,
+            "x": 0.72,
+            "y": 0.25
+          },
+          {
+            "playerSlug": "f0rg3",
+            "nick": "f0rg3",
+            "team": "B",
+            "hp": 100,
+            "armor": 100,
+            "money": 3310,
+            "kills": 8,
+            "assists": 2,
+            "deaths": 8,
+            "adr": 69.4,
+            "weapon": "AK-47",
+            "alive": true,
+            "x": 0.68,
+            "y": 0.47
+          },
+          {
+            "playerSlug": "zantaro",
+            "nick": "zantaro",
+            "team": "B",
+            "hp": 100,
+            "armor": 100,
+            "money": 3820,
+            "kills": 9,
+            "assists": 3,
+            "deaths": 9,
+            "adr": 73.8,
+            "weapon": "AWP",
+            "alive": true,
+            "x": 0.8,
+            "y": 0.63
+          },
+          {
+            "playerSlug": "b1bl",
+            "nick": "b1bL",
+            "team": "B",
+            "hp": 100,
+            "armor": 100,
+            "money": 4330,
+            "kills": 10,
+            "assists": 0,
+            "deaths": 7,
+            "adr": 78.2,
+            "weapon": "AK-47",
+            "alive": true,
+            "x": 0.61,
+            "y": 0.75
+          },
+          {
+            "playerSlug": "dan1cee",
+            "nick": "dan1cee",
+            "team": "B",
+            "hp": 100,
+            "armor": 100,
+            "money": 4840,
+            "kills": 11,
+            "assists": 1,
+            "deaths": 8,
+            "adr": 82.6,
+            "weapon": "AWP",
+            "alive": true,
+            "x": 0.54,
+            "y": 0.56
+          }
+        ],
+        "killfeed": [
+          {
+            "killer": "w0k",
+            "victim": "maLLii",
+            "weapon": "AK-47",
+            "headshot": true,
+            "team": "A"
+          },
+          {
+            "killer": "f0rg3",
+            "victim": "Skverrrr",
+            "weapon": "AWP",
+            "headshot": false,
+            "team": "B"
+          }
+        ],
+        "bomb": {
+          "state": "carried",
+          "x": 0.58,
+          "y": 0.48
+        }
+      },
+      "betaHidden": true
+    },
+    {
+      "id": "match-sunstrike-r16-jfk-fish",
+      "eventSlug": "sun-strike",
+      "date": "",
+      "time": "",
+      "status": "FINISHED",
+      "bo": "BO1",
+      "stage": "1/4 финала",
+      "teamA": "jfk",
+      "teamB": "fish-team",
+      "scoreA": 13,
+      "scoreB": 4,
+      "map": "Mirage",
+      "location": "Москва",
+      "mode": "5x5",
+      "playerStats": [
+        {
+          "playerSlug": "king",
+          "kills": 21,
+          "deaths": 7,
+          "assists": 4
+        },
+        {
+          "playerSlug": "veidt-depr",
+          "kills": 2,
+          "deaths": 9,
+          "assists": 1
+        },
+        {
+          "playerSlug": "lostkilkau",
+          "kills": 15,
+          "deaths": 10,
+          "assists": 7
+        },
+        {
+          "playerSlug": "modify",
+          "kills": 25,
+          "deaths": 4,
+          "assists": 1
+        },
+        {
+          "playerSlug": "vernixz",
+          "kills": 16,
+          "deaths": 9,
+          "assists": 3
+        },
+        {
+          "playerSlug": "x0rek",
+          "kills": 11,
+          "deaths": 15,
+          "assists": 0
+        },
+        {
+          "playerSlug": "kos-kwc",
+          "kills": 7,
+          "deaths": 17,
+          "assists": 2
+        },
+        {
+          "playerSlug": "fro9",
+          "kills": 8,
+          "deaths": 15,
+          "assists": 3
+        },
+        {
+          "playerSlug": "pokayashka",
+          "kills": 9,
+          "deaths": 15,
+          "assists": 3
+        },
+        {
+          "playerSlug": "fish-player",
+          "kills": 3,
+          "deaths": 17,
+          "assists": 2
+        }
+      ],
+      "mapImage": "/assets/maps/map-mirage.jpg"
+    },
+    {
+      "id": "match-sunstrike-r16-pivnaya-platina",
+      "eventSlug": "sun-strike",
+      "date": "",
+      "time": "",
+      "status": "FINISHED",
+      "bo": "BO1",
+      "stage": "1/4 финала",
+      "teamA": "pivnaya-kega",
+      "teamB": "platina-esports",
+      "scoreA": 13,
+      "scoreB": 8,
+      "map": "Cache",
+      "location": "Москва",
+      "mode": "5x5",
+      "playerStats": [
+        {
+          "playerSlug": "pryzrock",
+          "kills": 7,
+          "deaths": 13,
+          "assists": 6
+        },
+        {
+          "playerSlug": "y0r1k-z",
+          "kills": 19,
+          "deaths": 13,
+          "assists": 7
+        },
+        {
+          "playerSlug": "arti4e",
+          "kills": 22,
+          "deaths": 12,
+          "assists": 7
+        },
+        {
+          "playerSlug": "mamma-mia",
+          "kills": 22,
+          "deaths": 15,
+          "assists": 6
+        },
+        {
+          "playerSlug": "traweru",
+          "kills": 13,
+          "deaths": 14,
+          "assists": 2
+        },
+        {
+          "playerSlug": "a1ma3ik",
+          "kills": 6,
+          "deaths": 17,
+          "assists": 3
+        },
+        {
+          "playerSlug": "oaz1s",
+          "kills": 10,
+          "deaths": 16,
+          "assists": 5
+        },
+        {
+          "playerSlug": "magnojezzz",
+          "kills": 12,
+          "deaths": 19,
+          "assists": 5
+        },
+        {
+          "playerSlug": "b1rb4risk0",
+          "kills": 24,
+          "deaths": 13,
+          "assists": 4
+        },
+        {
+          "playerSlug": "morix",
+          "kills": 10,
+          "deaths": 15,
+          "assists": 3
+        }
+      ],
+      "mapImage": "/assets/maps/map-cache.jpg"
+    },
+    {
+      "id": "match-sunstrike-r16-curia-holoxy",
+      "eventSlug": "sun-strike",
+      "date": "",
+      "time": "",
+      "status": "FINISHED",
+      "bo": "BO1",
+      "stage": "1/4 финала",
+      "teamA": "curia",
+      "teamB": "holoxy",
+      "scoreA": 13,
+      "scoreB": 6,
+      "map": "",
+      "location": "",
+      "mode": "5x5",
+      "playerStats": [
+        {
+          "playerSlug": "benz1n92",
+          "kills": 15,
+          "deaths": 17,
+          "assists": 4,
+          "damage": 1607,
+          "adr": 85,
+          "rating": 0.99,
+          "kast": 63,
+          "openingKills": 2,
+          "multikills": 1
+        },
+        {
+          "playerSlug": "boll-me-kurac",
+          "kills": 12,
+          "deaths": 17,
+          "assists": 8,
+          "damage": 1777,
+          "adr": 94,
+          "rating": 0.87,
+          "kast": 47,
+          "openingKills": 2,
+          "multikills": 2
+        },
+        {
+          "playerSlug": "w0k",
+          "kills": 10,
+          "deaths": 16,
+          "assists": 2,
+          "damage": 1067,
+          "adr": 56,
+          "rating": 0.66,
+          "kast": 57,
+          "openingKills": 1,
+          "multikills": 1
+        },
+        {
+          "playerSlug": "cyber-sperma",
+          "kills": 9,
+          "deaths": 17,
+          "assists": 2,
+          "damage": 962,
+          "adr": 51,
+          "rating": 0.59,
+          "kast": 57,
+          "openingKills": 1,
+          "multikills": 1
+        },
+        {
+          "playerSlug": "skverrrr",
+          "kills": 6,
+          "deaths": 16,
+          "assists": 2,
+          "damage": 936,
+          "adr": 49,
+          "rating": 0.43,
+          "kast": 42,
+          "openingKills": 1,
+          "multikills": 2
+        },
+        {
+          "playerSlug": "mallii",
+          "kills": 22,
+          "deaths": 10,
+          "assists": 3,
+          "damage": 2107,
+          "adr": 111,
+          "rating": 1.87,
+          "kast": 84,
+          "openingKills": 6,
+          "multikills": 4
+        },
+        {
+          "playerSlug": "f0rg3",
+          "kills": 23,
+          "deaths": 12,
+          "assists": 8,
+          "damage": 2518,
+          "adr": 133,
+          "rating": 1.84,
+          "kast": 84,
+          "openingKills": 4,
+          "multikills": 1
+        },
+        {
+          "playerSlug": "zantaro",
+          "kills": 15,
+          "deaths": 10,
+          "assists": 4,
+          "damage": 1643,
+          "adr": 86,
+          "rating": 1.32,
+          "kast": 84,
+          "openingKills": 1,
+          "multikills": 5
+        },
+        {
+          "playerSlug": "b1bl",
+          "kills": 13,
+          "deaths": 11,
+          "assists": 3,
+          "damage": 1221,
+          "adr": 64,
+          "rating": 1.1,
+          "kast": 78,
+          "openingKills": 1,
+          "multikills": 3
+        },
+        {
+          "playerSlug": "dan1cee",
+          "kills": 10,
+          "deaths": 10,
+          "assists": 3,
+          "damage": 1080,
+          "adr": 57,
+          "rating": 0.9,
+          "kast": 68,
+          "openingKills": 0,
+          "multikills": 2
+        }
+      ]
+    },
+    {
+      "id": "match-sunstrike-r16-wild-eclipse",
+      "eventSlug": "sun-strike",
+      "date": "",
+      "time": "",
+      "status": "FINISHED",
+      "bo": "BO1",
+      "stage": "1/4 финала",
+      "teamA": "wild-i2",
+      "teamB": "team-eclipse",
+      "scoreA": 13,
+      "scoreB": 0,
+      "map": "",
+      "location": "",
+      "mode": "5x5",
+      "playerStats": []
+    },
+    {
+      "id": "match-sunstrike-sf-wild-jfk",
+      "eventSlug": "sun-strike",
+      "date": "",
+      "time": "",
+      "status": "FINISHED",
+      "bo": "BO3",
+      "mode": "5x5",
+      "stage": "1/2 финала",
+      "teamA": "wild-i2",
+      "teamB": "jfk",
+      "scoreA": 2,
+      "scoreB": 0,
+      "map": "",
+      "location": "",
+      "playerStats": [],
+      "maps": [
+        {
+          "name": "Nuke",
+          "scoreA": 13,
+          "scoreB": 3,
+          "pick": "",
+          "played": true,
+          "image": "/assets/maps/map-nuke.jpg",
+          "playerStats": [
+            {
+              "playerSlug": "lite-iomen",
+              "kills": 17,
+              "deaths": 7,
+              "assists": 6
+            },
+            {
+              "playerSlug": "lite-miracle",
+              "kills": 17,
+              "deaths": 9,
+              "assists": 4
+            },
+            {
+              "playerSlug": "altius-natus",
+              "kills": 12,
+              "deaths": 9,
+              "assists": 4
+            },
+            {
+              "playerSlug": "nirkoisik",
+              "kills": 8,
+              "deaths": 15,
+              "assists": 2
+            },
+            {
+              "playerSlug": "lostkilkau",
+              "kills": 9,
+              "deaths": 14,
+              "assists": 1
+            },
+            {
+              "playerSlug": "waitq-911",
+              "kills": 8,
+              "deaths": 13,
+              "assists": 2
+            },
+            {
+              "playerSlug": "modify",
+              "kills": 7,
+              "deaths": 15,
+              "assists": 1
+            }
+          ]
+        },
+        {
+          "name": "Dust2",
+          "scoreA": 13,
+          "scoreB": 3,
+          "pick": "",
+          "played": true,
+          "image": "/assets/maps/map-dust2.jpg",
+          "playerStats": []
+        },
+        {
+          "name": "Anubis",
+          "scoreA": null,
+          "scoreB": null,
+          "pick": "DECIDER",
+          "played": false,
+          "image": "/assets/maps/map-anubis.jpg",
+          "playerStats": []
+        }
+      ]
+    },
+    {
+      "id": "match-sunstrike-sf-curia-pivnaya",
+      "eventSlug": "sun-strike",
+      "date": "",
+      "time": "",
+      "status": "FINISHED",
+      "bo": "BO3",
+      "mode": "5x5",
+      "stage": "1/2 финала",
+      "teamA": "curia",
+      "teamB": "pivnaya-kega",
+      "scoreA": 1,
+      "scoreB": 2,
+      "map": "",
+      "location": "Екатеринбург",
+      "playerStats": [],
+      "maps": [
+        {
+          "name": "Dust2",
+          "scoreA": 13,
+          "scoreB": 11,
+          "pick": "CURIA PICK",
+          "played": true,
+          "image": "/assets/maps/map-dust2.jpg",
+          "playerStats": [
+            {
+              "playerSlug": "boss-pro",
+              "kills": 12,
+              "deaths": 18,
+              "assists": 4
+            },
+            {
+              "playerSlug": "f0rg3",
+              "kills": 14,
+              "deaths": 19,
+              "assists": 7
+            },
+            {
+              "playerSlug": "mallii",
+              "kills": 27,
+              "deaths": 15,
+              "assists": 4
+            },
+            {
+              "playerSlug": "zantaro",
+              "kills": 22,
+              "deaths": 17,
+              "assists": 3
+            },
+            {
+              "playerSlug": "skazali-pom",
+              "kills": 18,
+              "deaths": 15,
+              "assists": 4
+            },
+            {
+              "playerSlug": "pryzrock",
+              "kills": 22,
+              "deaths": 18,
+              "assists": 9
+            },
+            {
+              "playerSlug": "bot-jenssen",
+              "kills": 0,
+              "deaths": 0,
+              "assists": 0
+            },
+            {
+              "playerSlug": "bot-cory",
+              "kills": 0,
+              "deaths": 0,
+              "assists": 0
+            },
+            {
+              "playerSlug": "y0r1k-z",
+              "kills": 20,
+              "deaths": 20,
+              "assists": 5
+            },
+            {
+              "playerSlug": "traweru",
+              "kills": 17,
+              "deaths": 20,
+              "assists": 7
+            }
+          ]
+        },
+        {
+          "name": "Nuke",
+          "scoreA": 8,
+          "scoreB": 13,
+          "pick": "PIVNAYA KEGA PICK",
+          "played": true,
+          "image": "/assets/maps/map-nuke.jpg",
+          "playerStats": []
+        },
+        {
+          "name": "Mirage",
+          "scoreA": 6,
+          "scoreB": 13,
+          "pick": "DECIDER",
+          "played": true,
+          "image": "/assets/maps/map-mirage.jpg",
+          "playerStats": []
+        }
+      ]
+    }
+  ],
+  "rankings": [
+    {
+      "id": "str-wild-i2",
+      "position": 1,
+      "teamSlug": "wild-i2",
+      "points": 46,
+      "movement": 0,
+      "tiebreakRoundDiff": 33,
+      "provisional": true,
+      "system": "CTR"
+    },
+    {
+      "id": "str-pivnaya-kega",
+      "position": 2,
+      "teamSlug": "pivnaya-kega",
+      "points": 42,
+      "movement": 0,
+      "tiebreakRoundDiff": 15,
+      "provisional": true,
+      "system": "CTR"
+    },
+    {
+      "id": "str-curia",
+      "position": 3,
+      "teamSlug": "curia",
+      "points": 35,
+      "movement": 0,
+      "tiebreakRoundDiff": -3,
+      "provisional": true,
+      "system": "CTR"
+    },
+    {
+      "id": "str-jfk",
+      "position": 4,
+      "teamSlug": "jfk",
+      "points": 29,
+      "movement": 0,
+      "tiebreakRoundDiff": -11,
+      "provisional": true,
+      "system": "CTR"
+    },
+    {
+      "id": "str-platina-esports",
+      "position": 5,
+      "teamSlug": "platina-esports",
+      "points": 24,
+      "movement": 0,
+      "tiebreakRoundDiff": -5,
+      "provisional": true,
+      "system": "CTR"
+    },
+    {
+      "id": "str-holoxy",
+      "position": 6,
+      "teamSlug": "holoxy",
+      "points": 18,
+      "movement": 0,
+      "tiebreakRoundDiff": -7,
+      "provisional": true,
+      "system": "CTR"
+    },
+    {
+      "id": "str-fish-team",
+      "position": 7,
+      "teamSlug": "fish-team",
+      "points": 12,
+      "movement": 0,
+      "tiebreakRoundDiff": -9,
+      "provisional": true,
+      "system": "CTR"
+    },
+    {
+      "id": "str-team-eclipse",
+      "position": 8,
+      "teamSlug": "team-eclipse",
+      "points": 8,
+      "movement": 0,
+      "tiebreakRoundDiff": -13,
+      "provisional": true,
+      "system": "CTR"
+    }
+  ],
+  "transfers": [],
+  "news": [
+    {
+      "id": "news-mlt-s5-announcement",
+      "tag": "MLT LEAGUE",
+      "title": "MLT LEAGUE S5 станет следующим главным турниром STTV",
+      "excerpt": "14–16 августа · 8 команд · BO3 · ONLINE · призовой фонд 2500 ₽.",
+      "url": "/events/mlt-league-s5",
+      "time": "анонс"
+    },
+    {
+      "id": "news-sunstrike",
+      "title": "CURIA проходит HOLOXY на SUN STRIKE",
+      "tag": "SUN STRIKE",
+      "excerpt": "Четвертьфинал завершён со счётом 13:6.",
+      "url": "/events/sun-strike",
+      "time": ""
+    }
+  ],
+  "brackets": {
+    "sun-strike": {
+      "quarterfinals": [
+        {
+          "id": "qf1",
+          "matchId": "match-sunstrike-r16-curia-holoxy",
+          "a": "curia",
+          "sa": 13,
+          "b": "holoxy",
+          "sb": 6
+        },
+        {
+          "id": "qf2",
+          "matchId": "match-sunstrike-r16-pivnaya-platina",
+          "a": "pivnaya-kega",
+          "sa": 13,
+          "b": "platina-esports",
+          "sb": 8
+        },
+        {
+          "id": "qf3",
+          "matchId": "match-sunstrike-r16-wild-eclipse",
+          "a": "wild-i2",
+          "sa": 13,
+          "b": "team-eclipse",
+          "sb": 0
+        },
+        {
+          "id": "qf4",
+          "matchId": "match-sunstrike-r16-jfk-fish",
+          "a": "jfk",
+          "sa": 13,
+          "b": "fish-team",
+          "sb": 4
+        }
+      ],
+      "semifinals": [
+        {
+          "id": "sf1",
+          "matchId": "match-sunstrike-sf-curia-pivnaya",
+          "a": "curia",
+          "sa": 1,
+          "b": "pivnaya-kega",
+          "sb": 2
+        },
+        {
+          "id": "sf2",
+          "matchId": "match-sunstrike-sf-wild-jfk",
+          "a": "wild-i2",
+          "sa": 2,
+          "b": "jfk",
+          "sb": 0
+        }
+      ],
+      "final": [
+        {
+          "id": "f1",
+          "a": "pivnaya-kega",
+          "sa": null,
+          "b": "wild-i2",
+          "sb": null
+        }
+      ]
+    }
+  },
+  "strMeta": {
+    "name": "STR Beta",
+    "method": "VRS-inspired",
+    "seed": 1500,
+    "fixedRD": 75,
+    "scope": "SUN STRIKE",
+    "note": "Head-to-head Glicko core with equal 1500 seed. Prize-money/network seeding unavailable. Ties are ordered by round differential.",
+    "officialValveVRS": false
+  },
+  "streamRequests": [],
+  "users": [],
+  "submissions": [],
+  "organizerApplications": [],
+  "auditLog": [],
+  "ctrMeta": {
+    "name": "CTR Beta",
+    "method": "STTV competitive team rating",
+    "lastDecayAt": "2026-08-09T00:00:00Z",
+    "weeklyBaseDecay": 0.5,
+    "inactiveExtraDecay": 0.5,
+    "inactiveAfterDays": 14,
+    "note": "Новая команда получает CTR только после первого подтверждённого матча."
+  },
+  "betaSettings": {
+    "version": "BETA 1",
+    "publicHomeMatchWindowHours": 2,
+    "singleAd": true
+  }
+}

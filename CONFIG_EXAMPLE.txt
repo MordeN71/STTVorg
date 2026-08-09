@@ -1,0 +1,10 @@
+STTV BETA — optional environment variables
+
+PORT=3320
+STTV_CONTROL_PATH=/your-private-control-path
+FACEIT_CLIENT_ID=your_faceit_client_id
+FACEIT_CLIENT_SECRET=your_faceit_client_secret
+PUBLIC_ORIGIN=https://your-domain.example
+
+ADMIN_PASSWORD is intentionally not enabled by start.bat.
+Use SETUP_OWNER.bat once to create the first ADMIN account.

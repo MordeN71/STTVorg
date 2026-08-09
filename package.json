@@ -1,0 +1,14 @@
+{
+  "name": "sttv-beta",
+  "version": "1.0.0-beta.1",
+  "private": true,
+  "description": "STTV Beta — CS2 teams, tournaments, CTR, moderation, accounts and low-latency GSI live match center",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
